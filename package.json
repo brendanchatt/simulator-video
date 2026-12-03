@@ -1,0 +1,25 @@
+{
+  "name": "simulator-video-cli",
+  "version": "0.1.0",
+  "description": "Record focused simulator interactions and generate timestamped contact sheets for visual review",
+  "type": "commonjs",
+  "bin": {
+    "simulator-video": "index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "files": [
+    "index.js",
+    "analyzer/index.js",
+    "analyzer/load_env.js",
+    "analyzer/run_analyzer.sh",
+    "analyzer/package.json",
+    "analyzer/.env.local.example",
+    "analyzer/CONVENTION.md",
+    "docs/analysis-strategy.md"
+  ]
+}

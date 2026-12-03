@@ -1,0 +1,33 @@
+.DS_Store
+node_modules/
+
+# Local API keys and runtime files.
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Generated recordings/state.
+*.mp4
+*.mov
+*.log
+active-recording.json
+
+# Extracted visual evidence and analysis sidecars.
+frames/
+frame-maps/
+recordings/
+contact_sheet_*.jpg
+manifest.json
+*.timing.json
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mkv
+*.webm
+*.pem
+*.p8
+*.key
+credentials*.json
+service-account*.json

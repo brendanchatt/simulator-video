@@ -1,0 +1,8 @@
+{
+  "name": "simulator-video-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze simulator recordings using Gemini via Vertex AI REST API",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {}
+}
